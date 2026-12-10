@@ -123,9 +123,11 @@ nav:
       - موقعیت‌های شغلی: industry/positions.md
   - آموزش:
       - courses/index.md
+      - کارآفرینی: https://www.m-zakeri.ir/Entrep/
       - مهندسی کامپایلر: courses/compiler_engineering.md
+      - مهندسی نرم افزار : https://www.m-zakeri.ir/SE1/
       - آزمون نرم‌افزار: courses/software_testing.md
-      - برنامه‌نویسی ساخت‌یافته در C: courses/c_programming.md
+      - برنامه‌نویسی C: courses/c_programming.md
       - مهندسی نرم‌افزار پیشرفته: courses/software_engineering_advanced.md
       - آزمون و تحلیل نرم‌افزار پیشرفته: courses/software_testing_advanced.md
       - اصول و الگوها در مهندسی نرم‌افزار: courses/software_engineering_patterns.md
@@ -141,9 +143,9 @@ nav:
       - اعضای سابق: people/alumni.md
   - پروژه‌ها:
       - projects/index.md
-      - دانشجویان دکتری: projects/phd.md
-      - دانشجویان کارشناسی ارشد: projects/msc.md
-      - دانشجویان کارشناسی: projects/bsc.md
+      - دکتری: projects/phd.md
+      - کارشناسی ارشد: projects/msc.md
+      - کارشناسی: projects/bsc.md
       - داوری‌ها: projects/peer_reviews.md
   - بلاگ:
       - blog/index.md
