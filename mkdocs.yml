@@ -140,7 +140,7 @@ nav:
       - دانشجویان دکتری: people/phd.md
       - دانشجویان کارشناسی ارشد: people/msc.md
       - دانشجویان کارشناسی: people/bsc.md
-      - اعضای سابق: people/alumni.md
+      - همکاران پژوهشی و اعضای سابق: people/alumni.md
   - پروژه‌ها:
       - projects/index.md
       - دکتری: projects/phd.md
@@ -149,6 +149,7 @@ nav:
       - داوری‌ها: projects/peer_reviews.md
   - بلاگ:
       - blog/index.md
+  - حمایت مالی: funding.md
   - پرسش‌های متداول: faq.md
   - ارتباط با ما: contact.md
 
